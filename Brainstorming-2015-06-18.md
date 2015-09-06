@@ -1,0 +1,1 @@
+Gehe zu https://github.com/dukecon/dukecon/wiki/Brainstorming-2015-06-18
